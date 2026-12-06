@@ -1,12 +1,12 @@
-\# Case TRI-2026-0417 — Email Exfiltration Investigation
+\# Case TRI-2026-0417 — Email Compromise Investigation
 
 
 
-\*\*Classification:\*\* Internal matter — employee mailbox investigation
+\*\*Classification:\*\* Internal matter — executive mailbox investigation
 
-\*\*Examiner:\*\* R. \[surname]
+\*\*Examiner:\*\* R. D.
 
-\*\*Activity window:\*\* \[start date] – \[completion date]
+\*\*Activity window:\*\* 2026-11-10 – 2026-11-14
 
 \*\*Status:\*\* Closed — findings delivered
 
@@ -16,7 +16,7 @@
 
 
 
-Investigation into a suspected exfiltration of confidential material via corporate email from the subject's mailbox. Examination of the acquired disk image identified email traffic consistent with the unauthorized outbound transmission of \[document/materiel — match to your finding]. A display-name spoofing technique was identified in the related correspondence, supporting a social-engineering component to the activity.
+Investigation into a suspected mailbox compromise affecting an executive assistant's corporate email account, following anomalous payment-related correspondence. Examination of the acquired disk image identified email activity consistent with fraudulent bank-detail change requests issued under the display name of a known internal contact — a display-name spoof pattern indicative of business email compromise (BEC). Supporting artifacts indicate the exchange preceded an attempted misdirection of an outgoing vendor payment.
 
 
 
@@ -28,7 +28,7 @@ Investigation into a suspected exfiltration of confidential material via corpora
 
 |---|---|
 
-| Evidence item | Disk image, subject workstation (E01 format) |
+| Evidence item | EV-0417-A — disk image, subject workstation (Dell OptiPlex 9020, E01 format) |
 
 | Dataset | NPS/M57 corporate mail corpus — public evidentiary image, used under its distribution terms |
 
@@ -62,7 +62,7 @@ FTK Imager verification pass — computed MD5 matched the vendor-recorded hash, 
 
 
 
-Raw message examination located the outbound transmissions. Request-header analysis showed the display name presented a trusted internal identity while originating from an external element — a classic display-name spoof pattern enabling the request to bypass casual scrutiny.
+Raw message examination located the fraudulent correspondence. Request-header analysis showed the display name presented a trusted internal identity while originating from an external element — a classic display-name spoof pattern enabling the payment-change request to bypass casual scrutiny.
 
 
 
@@ -74,7 +74,7 @@ Raw message examination located the outbound transmissions. Request-header analy
 
 
 
-The transmitted attachment was recovered and catalogued with metadata for the findings record.
+The transmitted attachment associated with the fraudulent request was recovered and catalogued with metadata for the findings record.
 
 
 
@@ -86,7 +86,7 @@ The transmitted attachment was recovered and catalogued with metadata for the fi
 
 
 
-A reconstructed activity timeline from registry and file-system offsets (KAPE/RECmd) placed the transmissions in context of system usage, distinguishing scripted behaviour from ordinary user activity.
+A reconstructed activity timeline from registry and file-system artifacts (KAPE/RECmd) placed the transmissions in context of ordinary mailbox usage, distinguishing the compromise window from routine user activity.
 
 
 
@@ -98,7 +98,7 @@ A reconstructed activity timeline from registry and file-system offsets (KAPE/RE
 
 
 
-Maltego pivoting on the external elements mapped the receiving infrastructure and its relationships, informing remediation scope.
+Maltego pivoting on the external sender elements mapped the receiving infrastructure and its relationships, informing remediation scope and watchlist additions.
 
 
 
@@ -116,7 +116,7 @@ Maltego pivoting on the external elements mapped the receiving infrastructure an
 
 | Finding confidence | High — multiple independent artifacts corroborate (headers, attachment metadata, timeline) |
 
-| Scope | Limited to identified transmissions; no indication of wider staging activity on the examined image |
+| Scope | Limited to the identified correspondence; no indication of wider staging activity on the examined image |
 
 
 
@@ -124,7 +124,9 @@ Maltego pivoting on the external elements mapped the receiving infrastructure an
 
 
 
-\- Targeted awareness refresher on display-name spoofing for distribution-list users
+\- Targeted awareness refresher on display-name spoofing for executive-support and payments staff
+
+\- Out-of-band bank-detail verification requirement for all vendor payment changes
 
 \- External-display tagging for inbound externally-originated mail
 
