@@ -22,7 +22,7 @@ Digital forensics, incident response and threat intelligence casework, performed
 
 | EV-001 | Evidence acquisition \& memory capture | Chain of custody, imaging, verification hashing, triage collections | FTK Imager, KAPE, Eric Zimmerman tools, Volatility 3 |
 
-| TRI-2026-0417 | Email exfiltration investigation (M57 corpus) | Disk forensics, display-name spoofing analysis, infrastructure pivot, reporting | Autopsy, FTK Imager, KAPE/RECmd, Maltego |
+| TRI-2026-0417 | Email compromise investigation (M57 corpus) | Disk forensics, display-name spoofing analysis, infrastructure pivot, reporting | Autopsy, FTK Imager, KAPE/RECmd, Maltego |
 
 | LM-001 | Lateral movement timeline reconstruction | Windows event log analysis, dwell-time assessment | EvtxECmd, Timeline Explorer |
 
