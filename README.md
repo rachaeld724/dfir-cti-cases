@@ -56,11 +56,3 @@ Every case is documented to the same standard:
 
 \- Public datasets credited in the relevant case files
 
-
-
-\## Contact
-
-
-
-Questions on methodology: rachaeld724@gmail.com
-
